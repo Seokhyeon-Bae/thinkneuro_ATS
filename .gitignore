@@ -1,0 +1,32 @@
+# ── Secrets / environment ─────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.local
+.vercel/
+*service_account*.json
+*credentials*.json
+
+# ── Applicant data (never commit real PII) ────────────────────────────────────
+# Only example.csv (synthetic) is allowed.
+*.csv
+!example.csv
+*.pdf
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# ── Caches / editor ───────────────────────────────────────────────────────────
+cache/
+.claude/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
