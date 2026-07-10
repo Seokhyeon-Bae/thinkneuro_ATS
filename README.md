@@ -1,6 +1,14 @@
-# ThinkNeuro ATS — public reference
+# Applicant Tracking System (ATS) — public reference
 
-A sanitized excerpt of ThinkNeuro's applicant-intake service. It shows how we
+**By Andrew Bae**
+
+## About this repo
+
+This project was originally built for internal use while I was working at ThinkNeuro (from my work account, andrew@thinkneuro.org). I'm publishing a cleaned-up, credential-free, de-branded version of it here under my personal account as a portfolio/reference project. No ThinkNeuro-specific data, branding, API keys, or credentials are included — all secrets must be supplied via your own `.env` file (see `.env.example`).
+
+---
+
+A sanitized excerpt of an applicant-intake service. It shows how I
 
 1. **Receive applicant payloads** from our public intake websites over webhooks,
 2. **Expose multiple endpoints** so different intake forms — each on its own
